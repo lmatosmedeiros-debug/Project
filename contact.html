@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="normalize.css" />
     <link rel="stylesheet" href="reset.css" />
     <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="contact.css" />
   </head>
   <body>
     <header class="site-header">
@@ -59,5 +60,160 @@
         </nav>
       </div>
     </header>
+    <main>
+      <section class="hero hero-contact">
+        <div class="hero-container">
+          <div class="hero-content">
+            <h1>Find that elusive unicorn.</h1>
+          </div>
+
+          <div class="hero-image">
+            <svg
+              width="450"
+              height="450"
+              viewBox="0 0 450 450"
+              xmlns="http://w3.org"
+              role="img"
+              aria-label="Illustration de licorne"
+            >
+              <image href="assets/unic.png" width="450" height="450" />
+            </svg>
+          </div>
+        </div>
+
+        <img
+          src="assets/onda.png"
+          alt=""
+          class="hero-wave"
+          aria-hidden="true"
+        />
+      </section>
+
+      <section class="contact-section">
+        <div class="contact-header">
+          <h2>Get your Free Trial today</h2>
+          <p>
+            Contact our team to register your account and get full AI power.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <form class="contact-form" action="#" method="post">
+            <div class="form-row-half">
+              <div class="form-group">
+                <label for="first-name">First Name</label>
+                <input
+                  type="text"
+                  id="first-name"
+                  name="first-name"
+                  placeholder="FirstName"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="last-name">Last Name</label>
+                <input
+                  type="text"
+                  id="last-name"
+                  name="last-name"
+                  placeholder="LastName"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row-half">
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Email"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="reason">Reason Register</label>
+              <textarea
+                id="reason"
+                name="reason"
+                rows="4"
+                placeholder="Reason Register"
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn-register">Register</button>
+            </div>
+
+            <div class="form-newsletter-row">
+              <label for="newsletter">Subscribe NewsLetter</label>
+              <input
+                type="checkbox"
+                id="newsletter"
+                name="newsletter"
+                checked
+              />
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-logo">
+          <img src="assets/mythos.png" alt="Mythos logo" />
+          <p>©2023 Mythos LLC</p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-column">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="index.html">About</a></li>
+              <li><a href="#">News & Press</a></li>
+              <li><a href="blog.html">Careers</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="#">Customer Support</a></li>
+              <li><a href="#">Community Market</a></li>
+              <li><a href="#">Knowledge Base</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Follow</h4>
+            <ul>
+              <li><a href="#">Twitter</a></li>
+              <li><a href="#">Facebook</a></li>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Youtube</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms Of Use</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-unicorn">
+          <img src="assets/unifooter.png" alt="Illustration de licorne" />
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
